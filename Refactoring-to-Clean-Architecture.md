@@ -12,6 +12,9 @@ Roles:
     Only the outer layer can access anything outside of the code. 
     Code in inner layers can’t reference any outer layers.
 
+Microsoft Clean Architecture:
+https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures
+
 MyDesk with Clean Architecture:
 
 

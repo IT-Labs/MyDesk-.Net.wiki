@@ -13,7 +13,7 @@ Roles:
     Code in inner layers can’t reference any outer layers.
 
 Microsoft Clean Architecture:
-https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures
+https://learn.microsoft.com/en-us/dotnet/architecture/modern-web-apps-azure/common-web-application-architectures#clean-architecture
 
 MyDesk with Clean Architecture:
 
